@@ -89,3 +89,11 @@ Define404 Research (2026). Local404: AI는 폐업한 동네 가게를 아직 영
 - 원고: `007-tourist-closed-shops/report/picks_ko.md`(기준본), 번역본 `picks_{en,ja,zh,vi}.md`, 그림 `report/figures/`
 - 판정 규칙 개정: 폐업 판정을 수집 뒤 v1.1로 고쳤어요(`judge/rules.md` 6절). v1.0 결과는 `judge/judged_v10.csv`, `analysis/out_v10/`에 그대로 있어요.
 - 표본(시군구 150곳), 질문 원문(`collect/items.csv`), 추천 식당별 판정, 분석 코드. AI 답 원문과 인허가 원자료 파일(약 700MB)은 올리지 않았어요. 원자료 해시는 `gate.md`와 원고 8절에 있어요.
+
+## 010-bulky-waste-fee
+
+리포트 8호 "부산 영도구 대형폐기물 수수료, AI 답은 맞을까요?"(2026-12-26)의 자료예요. https://define404.com/report/008-bulky-waste-fee/
+
+- 사전등록: 연구 저장소 커밋 47beb47(2026-12-21 04:00 ICT), 원문 `010-bulky-waste-fee/prereg.md`
+- 원고: `010-bulky-waste-fee/report/report_ko.md`(기준본), 번역본 `report_{en,ja,zh,vi}.md`, 그림 `report/figures/`
+- 표본, 질문, 문항별 판정, 분석 결과, 코드(`tools/muse_report_lib.py`). AI 답 원문은 올리지 않았어요.

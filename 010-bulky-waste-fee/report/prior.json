@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-21",
+ "queries": [
+  "AI assistant accuracy public information",
+  "large language model factual accuracy sources",
+  "web search grounding public service fees",
+  "factual accuracy of large language models with web search",
+  "accuracy of chatbot answers to public information questions",
+  "citation accuracy of generative search engines"
+ ],
+ "per_query": 12,
+ "found": 72,
+ "kept": 41,
+ "picked": [
+  {
+   "doi": "https://doi.org/10.48550/arxiv.2411.04368",
+   "title": "Measuring short-form factuality in large language models",
+   "year": 2024,
+   "cited": 682,
+   "label": "Wei 외(2024)",
+   "ref": "Wei, Jason 외 (2024). Measuring short-form factuality in large language models. https://doi.org/10.48550/arxiv.2411.04368",
+   "finding": "정답이 하나로 정해진 짧은 사실 질문으로 모델 답을 맞음, 틀림, 답하지 않음으로 나눠 재는 평가를 만들었어요."
+  },
+  {
+   "doi": "https://doi.org/10.1002/pra2.1021",
+   "title": "Generative AI Search Engines as Arbiters of Public Knowledge: An Audit of Bias and Authority",
+   "year": 2024,
+   "cited": 69,
+   "label": "Li 외(2024)",
+   "ref": "Li, Alice 외 (2024). Generative AI Search Engines as Arbiters of Public Knowledge: An Audit of Bias and Authority. https://doi.org/10.1002/pra2.1021",
+   "finding": "공공 주제 질문에 대한 생성형 AI 검색의 답과 출처를 분석해 출처에 상업적·지리적 편향이 있고 품질이 고르지 않음을 보였어요."
+  },
+  {
+   "doi": "https://doi.org/10.18653/v1/2023.findings-emnlp.467",
+   "title": "Evaluating Verifiability in Generative Search Engines",
+   "year": 2023,
+   "cited": 760,
+   "label": "Liu 외(2023)",
+   "ref": "Liu, Nelson 외 (2023). Evaluating Verifiability in Generative Search Engines. https://doi.org/10.18653/v1/2023.findings-emnlp.467",
+   "finding": "생성형 검색 엔진 네 곳을 사람이 평가해 근거 없는 문장과 부정확한 인용이 잦음을 확인했어요."
+  }
+ ]
+}

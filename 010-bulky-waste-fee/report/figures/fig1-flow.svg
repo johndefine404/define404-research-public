@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 403" role="img" aria-labelledby="f1-t f1-d" font-family="'Wanted Sans Variable', 'Wanted Sans', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<title id="f1-t">그림 1. 이렇게 조사했어요</title>
+<desc id="f1-d">공개된 표에서 대형폐기물 120건을 뽑아 AI에게 묻고 공개된 값과 맞춰 본 순서</desc>
+<rect width="360" height="403" fill="#FBFAF7"/>
+<circle cx="28" cy="36" r="12" fill="#0A6797"/>
+<text x="28" y="41" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="52" y="42" font-size="16" font-weight="700" fill="#141414" text-anchor="start">정부가 공개한 표를 받았어요</text>
+<text x="52" y="71" font-size="13.5" font-weight="500" fill="#4A4844" text-anchor="start">공공데이터포털, 부산광역시 영도구</text>
+<line x1="28" y1="52" x2="28" y2="93" stroke="#B9B3A7" stroke-width="1.5"/>
+<circle cx="28" cy="111" r="12" fill="#0A6797"/>
+<text x="28" y="116" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="52" y="117" font-size="16" font-weight="700" fill="#141414" text-anchor="start">대형폐기물 120건을 뽑았어요</text>
+<text x="52" y="146" font-size="13.5" font-weight="500" fill="#4A4844" text-anchor="start">생활용품 등 60건, 가구·가전 60건을 무작위로</text>
+<line x1="28" y1="127" x2="28" y2="168" stroke="#B9B3A7" stroke-width="1.5"/>
+<circle cx="28" cy="186" r="12" fill="#0A6797"/>
+<text x="28" y="191" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="52" y="192" font-size="16" font-weight="700" fill="#141414" text-anchor="start">한 건씩 똑같이 물었어요</text>
+<text x="52" y="221" font-size="13.5" font-weight="500" fill="#4A4844" text-anchor="start">묻는 값: 대형폐기물 수수료</text>
+<line x1="28" y1="202" x2="28" y2="243" stroke="#B9B3A7" stroke-width="1.5"/>
+<circle cx="28" cy="261" r="12" fill="#0A6797"/>
+<text x="28" y="266" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="52" y="267" font-size="16" font-weight="700" fill="#141414" text-anchor="start">웹 검색을 쓰는 AI가 답했어요</text>
+<text x="52" y="296" font-size="13.5" font-weight="500" fill="#4A4844" text-anchor="start">메타의 AI 비서 Muse, 한국어</text>
+<line x1="28" y1="277" x2="28" y2="318" stroke="#B9B3A7" stroke-width="1.5"/>
+<circle cx="28" cy="336" r="12" fill="#0A6797"/>
+<text x="28" y="341" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="52" y="342" font-size="16" font-weight="700" fill="#141414" text-anchor="start">공개된 값과 맞춰 봤어요</text>
+<text x="52" y="371" font-size="13.5" font-weight="500" fill="#4A4844" text-anchor="start">맞음, 틀림, 말하지 않음 셋으로 나눴어요</text>
+</svg>

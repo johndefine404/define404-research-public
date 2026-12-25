@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 128" role="img" aria-labelledby="f4-t f4-d" font-family="'Wanted Sans Variable', 'Wanted Sans', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<title id="f4-t">그림 4. 값을 말한 답을 출처로 나눠 봤어요</title>
+<desc id="f4-d">그 밖의 답 120개 중 맞음 120, 틀림 0</desc>
+<rect width="360" height="128" fill="#FBFAF7"/>
+<text x="16" y="30" font-size="14" font-weight="700" fill="#141414" text-anchor="start">그 밖의 답 120개</text>
+<rect x="16.0" y="44" width="320.0" height="30" fill="#0A6797"/>
+<text x="23" y="64" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="start">120번</text>
+<rect x="16" y="84" width="11" height="11" rx="2" fill="#0A6797"/>
+<text x="32" y="94" font-size="12" font-weight="500" fill="#4A4844" text-anchor="start">맞음 120번</text>
+<rect x="101.92" y="84" width="11" height="11" rx="2" fill="#DA2D2D"/>
+<text x="117.92" y="94" font-size="12" font-weight="500" fill="#4A4844" text-anchor="start">틀림 0번</text>
+</svg>
