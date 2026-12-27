@@ -19,7 +19,7 @@ A study asking 120 bulky waste fee questions and checking the answers against a 
 - Date: 2026-12-26
 - Type: Measurement report. We asked 120 new bulky waste questions and judged the answers by rule.
 - Preregistration: research repository commit 47beb47 (2026-12-21 04:00 ICT). Before collection, we committed prereg.md with the hypotheses, sample, judging rules, and analysis methods.
-- DOI: https://doi.org/10.5281/zenodo.25640768
+- DOI: https://doi.org/10.5281/zenodo.25677118
 - Conflict of interest: Define404, the author's organization, is preparing AI response monitoring and store-level AI visibility diagnostic services. Its own products were not included in the study.
 
 ## Summary

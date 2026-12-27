@@ -19,7 +19,7 @@ Nghiên cứu hỏi 120 khoản phí rác thải cồng kềnh và đối chiế
 - Ngày: 2026-12-26
 - Loại: Báo cáo đo lường. Chúng tôi hỏi mới 120 khoản rác thải cồng kềnh và chấm theo quy tắc.
 - Đăng ký trước: commit kho nghiên cứu 47beb47 (2026-12-21 04:00 ICT). Trước khi thu thập, chúng tôi đã commit prereg.md chứa giả thuyết, mẫu, quy tắc chấm và phương pháp phân tích.
-- DOI: https://doi.org/10.5281/zenodo.25640768
+- DOI: https://doi.org/10.5281/zenodo.25677118
 - Xung đột lợi ích: Define404, tổ chức của tác giả, đang chuẩn bị dịch vụ giám sát phản hồi AI và chẩn đoán mức độ hiển thị AI theo cửa hàng. Sản phẩm của chính công ty không được đưa vào đối tượng nghiên cứu.
 
 ## Tóm tắt
