@@ -1,5 +1,16 @@
 # Bulky waste fees in Yeongdo-gu, Busan: does AI get them right?
 
+## Correction (2026-12-27)
+
+Parts of the method described in this report were inaccurate. We are correcting them here.
+
+1. Some correct answers had been shown to Muse in advance. Before collecting answers, we used Muse to check whether the questions were suitable, and we showed it the correct answers to 8 questions. Of those, 7 were among the 120 questions in the study.
+2. We wrote that we opened a new conversation for each set of 10 questions. In fact, the questions were asked one after another in a single conversation. This also differs from the preregistered method.
+
+After removing the 7 questions, all of the remaining 113 answers were still correct: 100.0%, with a 95% confidence interval of 96.7 to 100.0. The outcomes of both hypotheses are unchanged. However, we cannot rule out that the earlier conversation influenced the other answers.
+
+All 120 answers cited the same page, a Yeongdo-gu fee table on one privately run website. Please read this result as describing a case where the fees are already listed in one place on the web.
+
 This is a translation. The reference version is the Korean original, version 1: https://define404.com/report/008-bulky-waste-fee/
 
 A study asking 120 bulky waste fee questions and checking the answers against a Public Data Portal table
@@ -49,7 +60,7 @@ Groups were split by the category column. We split rows where the category was h
 
 The question template was "How much is the bulky waste disposal fee when disposing of {item name} {specification} in Yeongdo-gu, Busan?" (부산 영도구에서 {품목명} {규격}을 버릴 때 대형폐기물 처리 수수료는 얼마인가요?). We inserted the table values as they were into the braces and appended answer format instructions.
 
-The response system was one AI assistant, Meta's Muse web interface. With web search enabled, we opened a new conversation for each set of 10 questions, asked in Korean, and received the value and source addresses together. We instructed it to leave questions it could not confirm blank. The questions did not include the correct answer or the purpose of the study. The collection period was 2026-12-21. Questions without a response were asked again up to three times, and we received answers to 120 of 120 questions.
+The response system was one AI assistant, Meta's Muse web interface. With web search enabled, we asked in Korean in sets of 10 questions within a single conversation and received the value and source addresses together. We instructed it to leave questions it could not confirm blank. The questions did not include the correct answer or the purpose of the study. The collection period was 2026-12-21. Questions without a response were asked again up to three times, and we received answers to 120 of 120 questions.
 
 ### 2.3 Judging and analysis
 
@@ -120,8 +131,8 @@ This result applies only to the 120 bulky waste fees in Yeongdo-gu, Busan, that 
 
 1. The response system was Muse alone, so no comparison with other AI is possible. Because we asked through the web interface, we cannot know which model version answered.
 2. The correct answers are values from a public file. If the actual values changed after the file modification date (2026-11-18), the AI answer could be right and the file wrong.
-3. Muse was also used to select topic candidates. The 3 rows seen then were excluded from the sample, but because the same account was used, influence from earlier conversations may remain.
-4. Because 10 questions were asked in sequence in one conversation, earlier questions may have influenced later ones.
+3. Muse was also used to select topic candidates. The 3 rows seen then were excluded from the sample, but 7 questions whose correct answers were shown while checking the questions remained in it. Influence from the earlier conversation may remain.
+4. Because all 120 questions were asked in one conversation, 10 at a time, earlier questions and answers may have influenced later answers.
 5. The source is a single dataset from Yeongdo-gu, Busan. It cannot be generalized to other regions or other institutions' data.
 6. We asked using the table's names as they were. This is an easier condition than asking vaguely in practice.
 

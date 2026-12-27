@@ -1,5 +1,16 @@
 # Phí rác thải cồng kềnh ở Yeongdo-gu, Busan: câu trả lời của AI có đúng không?
 
+## Đính chính (2026-12-27)
+
+Phần mô tả phương pháp khảo sát trong báo cáo này có nội dung không đúng với thực tế. Chúng tôi xin đính chính như sau.
+
+1. Đáp án đúng của một số câu hỏi đã được cho Muse xem trước. Trước khi thu thập câu trả lời, chúng tôi dùng Muse để kiểm tra câu hỏi có phù hợp không và đã đưa kèm đáp án đúng của 8 câu. Trong đó, 7 câu nằm trong 120 câu được khảo sát.
+2. Chúng tôi đã viết rằng mở cuộc trò chuyện mới cho mỗi nhóm 10 câu hỏi. Thực tế, các câu hỏi được hỏi nối tiếp trong cùng một cuộc trò chuyện. Điều này cũng khác với phương pháp đã đăng ký trước.
+
+Sau khi bỏ 7 câu đó và tính lại, cả 113 câu còn lại vẫn đúng. Tỷ lệ đúng là 100.0%, khoảng tin cậy 95% là 96.7~100.0. Kết luận về hai giả thuyết không thay đổi. Tuy vậy, chúng tôi không thể loại trừ ảnh hưởng của cuộc trò chuyện trước đó đến các câu trả lời còn lại.
+
+Cả 120 câu trả lời đều dẫn cùng một trang: bảng phí của Yeongdo-gu trên một trang web tư nhân. Vì vậy, xin hãy hiểu đây là kết quả trong trường hợp bảng phí đã được tổng hợp sẵn tại một nơi trên web.
+
 Đây là bản dịch. Bản gốc là tiếng Hàn, phiên bản 1: https://define404.com/report/008-bulky-waste-fee/
 
 Nghiên cứu hỏi 120 khoản phí rác thải cồng kềnh và đối chiếu với giá trị trong bảng của Cổng Dữ liệu Công
@@ -49,7 +60,7 @@ Nhóm được chia theo cột phân loại. Chúng tôi chia dòng có phân lo
 
 Mẫu câu hỏi là “Phí xử lý rác thải cồng kềnh khi bỏ {tên mặt hàng} {quy cách} ở Yeongdo-gu, Busan là bao nhiêu?” (부산 영도구에서 {품목명} {규격}을 버릴 때 대형폐기물 처리 수수료는 얼마인가요?). Chúng tôi điền nguyên giá trị trong bảng vào vị trí dấu ngoặc nhọn và thêm hướng dẫn định dạng câu trả lời ở phía sau.
 
-Hệ thống phản hồi là một giao diện web trợ lý AI Muse của Meta. Với tìm kiếm web được bật, chúng tôi mở cuộc trò chuyện mới cho mỗi nhóm 10 câu hỏi, hỏi bằng tiếng Hàn và nhận cả giá trị cùng địa chỉ nguồn. Chúng tôi yêu cầu để trống các câu hỏi không thể xác nhận. Câu hỏi không chứa đáp án đúng hay mục đích nghiên cứu. Thời gian thu thập là 2026-12-21. Các câu hỏi không nhận được phản hồi được hỏi lại tối đa ba lần và chúng tôi nhận được câu trả lời cho 120 trong 120 câu.
+Hệ thống phản hồi là một giao diện web trợ lý AI Muse của Meta. Với tìm kiếm web được bật, chúng tôi hỏi bằng tiếng Hàn, lần lượt từng nhóm 10 câu trong cùng một cuộc trò chuyện và nhận cả giá trị cùng địa chỉ nguồn. Chúng tôi yêu cầu để trống các câu hỏi không thể xác nhận. Câu hỏi không chứa đáp án đúng hay mục đích nghiên cứu. Thời gian thu thập là 2026-12-21. Các câu hỏi không nhận được phản hồi được hỏi lại tối đa ba lần và chúng tôi nhận được câu trả lời cho 120 trong 120 câu.
 
 ### 2.3 Chấm kết quả và phân tích
 
@@ -120,8 +131,8 @@ Kết quả này chỉ áp dụng cho 120 khoản phí rác thải cồng kềnh
 
 1. Hệ thống phản hồi chỉ có Muse nên không thể so sánh với AI khác. Vì hỏi qua giao diện web, chúng tôi không biết phiên bản mô hình nào đã trả lời.
 2. Đáp án đúng là giá trị trong tệp công khai. Nếu giá trị thực tế thay đổi sau ngày sửa đổi tệp (2026-11-18), câu trả lời của AI có thể đúng và tệp có thể sai.
-3. Muse cũng được dùng để chọn ứng viên chủ đề. 3 dòng đã xem khi đó bị loại khỏi mẫu, nhưng vì dùng cùng tài khoản, ảnh hưởng từ các cuộc trò chuyện trước có thể vẫn còn.
-4. Vì hỏi liên tiếp 10 câu trong một cuộc trò chuyện, các câu hỏi trước có thể ảnh hưởng đến các câu hỏi sau.
+3. Muse cũng được dùng để chọn ứng viên chủ đề. 3 dòng đã xem khi đó bị loại khỏi mẫu, nhưng 7 câu đã được cho xem đáp án khi kiểm tra câu hỏi vẫn còn trong mẫu. Ảnh hưởng từ cuộc trò chuyện trước có thể vẫn còn.
+4. Vì cả 120 câu được hỏi liên tiếp theo từng nhóm 10 câu trong cùng một cuộc trò chuyện, các câu hỏi và câu trả lời trước có thể ảnh hưởng đến các câu trả lời sau.
 5. Nguồn là một bộ dữ liệu duy nhất từ Yeongdo-gu, thành phố Busan. Không thể khái quát sang dữ liệu của khu vực khác hay cơ quan khác.
 6. Chúng tôi hỏi bằng tên trong bảng nguyên văn. Đây là điều kiện dễ hơn so với việc hỏi mơ hồ trong thực tế.
 
